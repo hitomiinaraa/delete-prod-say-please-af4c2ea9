@@ -2,6 +2,7 @@
 // for a pleasant evening, followed by total data loss treated as a
 // minor social slip, then a home-cooked dish offered as compensation.
 // Politeness stays perfectly intact while everything else is gone.
+// Courtesy costs almost nothing, which is why its absence rings so loudly.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
